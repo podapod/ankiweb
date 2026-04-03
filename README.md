@@ -1,0 +1,61 @@
+[aguslr/docker-ankiweb][1]
+==========================
+
+[![docker-pulls](https://img.shields.io/docker/pulls/aguslr/ankiweb)](https://hub.docker.com/r/aguslr/ankiweb) [![image-size](https://img.shields.io/docker/image-size/aguslr/ankiweb/latest)](https://hub.docker.com/r/aguslr/ankiweb)
+
+
+This *Docker* image sets up *AnkiWeb* inside a docker container.
+
+> **[AnkiWeb][2]** is a free companion to the computer version of Anki. AnkiWeb
+> can be used to review online when you don't have access to your home
+> computer, and can be used to keep your cards synchronized across multiple
+> machines
+
+
+Installation
+------------
+
+To use *docker-ankiweb*, follow these steps:
+
+1. Clone and start the container:
+
+       docker run -p 8080:8080 \
+         -e SYNC_USER1=user1:pass1 \
+         -v ./data:/data \
+         docker.io/aguslr/ankiweb:latest
+
+2. Access the WebUI with your browser by going to <http://127.0.0.1:8080>.
+
+
+### Variables
+
+The image is configured using environment variables passed at runtime:
+
+| Variable                | Function                       | Default     | Required |
+| :---------------------- | :----------------------------- | :---------- | -------- |
+| `SYNC_HOST`             | IP address to listen on        | `127.0.0.1` | N        |
+| `SYNC_PORT`             | Port to listen on              | `8080`      | N        |
+| `SYNC_BASE`             | Directory to store data        | `/data`     | N        |
+| `PASSWORDS_HASHED`      | Whether to use hased passwords | `0`         | N        |
+| `MAX_SYNC_PAYLOAD_MEGS` | Upload limit in MB             | `100`       | N        |
+| `SYNC_USER1`            | First user and password/hash   | EMPTY       | Y        |
+| `SYNC_USER`<N>          | `N` user and password/hash     | EMPTY       | N        |
+
+
+Build locally
+-------------
+
+Instead of pulling the image from a remote repository, you can build it locally:
+
+1. Clone the repository:
+
+       git clone https://github.com/aguslr/docker-ankiweb.git
+
+2. Change into the newly created directory and use `docker-compose` to build and
+   launch the container:
+
+       cd docker-ankiweb && docker-compose up --build -d
+
+
+[1]: https://github.com/aguslr/docker-ankiweb
+[2]: https://docs.ankiweb.net/
