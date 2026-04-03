@@ -1,0 +1,12 @@
+services:
+  ankiweb:
+    container_name: ankiweb
+    build:
+      context: .
+    restart: unless-stopped
+    environment:
+      - SYNC_USER1=user1:pass1
+    volumes:
+      - ./data:/data
+    ports:
+      - 8080:8080/tcp
