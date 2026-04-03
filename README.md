@@ -31,15 +31,15 @@ To use *docker-ankiweb*, follow these steps:
 
 The image is configured using environment variables passed at runtime:
 
-| Variable                | Function                       | Default     | Required |
-| :---------------------- | :----------------------------- | :---------- | -------- |
-| `SYNC_HOST`             | IP address to listen on        | `127.0.0.1` | N        |
-| `SYNC_PORT`             | Port to listen on              | `8080`      | N        |
-| `SYNC_BASE`             | Directory to store data        | `/data`     | N        |
-| `PASSWORDS_HASHED`      | Whether to use hased passwords | `0`         | N        |
-| `MAX_SYNC_PAYLOAD_MEGS` | Upload limit in MB             | `100`       | N        |
-| `SYNC_USER1`            | First user and password/hash   | EMPTY       | Y        |
-| `SYNC_USER<N>`          | `<N>` user and password/hash   | EMPTY       | N        |
+| Variable                | Function                         | Default     | Required |
+| :---------------------- | :------------------------------- | :---------- | -------- |
+| `SYNC_HOST`             | IP address to listen on          | `127.0.0.1` | N        |
+| `SYNC_PORT`             | Port to listen on                | `8080`      | N        |
+| `SYNC_BASE`             | Directory to store data          | `/data`     | N        |
+| `PASSWORDS_HASHED`      | Whether to use hashed passwords  | `0`         | N        |
+| `SYNC_USER1`            | First user's `username:password` | EMPTY       | Y        |
+| `SYNC_USER<N>`          | `<N>` user's `username:password` | EMPTY       | N        |
+| `MAX_SYNC_PAYLOAD_MEGS` | Upload limit in MB               | `100`       | N        |
 
 
 Build locally
