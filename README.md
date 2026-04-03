@@ -39,7 +39,7 @@ The image is configured using environment variables passed at runtime:
 | `PASSWORDS_HASHED`      | Whether to use hased passwords | `0`         | N        |
 | `MAX_SYNC_PAYLOAD_MEGS` | Upload limit in MB             | `100`       | N        |
 | `SYNC_USER1`            | First user and password/hash   | EMPTY       | Y        |
-| `SYNC_USER`<N>          | `N` user and password/hash     | EMPTY       | N        |
+| `SYNC_USER<N>`          | `<N>` user and password/hash   | EMPTY       | N        |
 
 
 Build locally
