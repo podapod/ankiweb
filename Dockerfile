@@ -17,5 +17,5 @@ EOT
 ENV SYNC_BASE=/data
 EXPOSE 8080/tcp
 
-ENTRYPOINT ["anki"]
-CMD ["--syncserver"]
+ENTRYPOINT ["python3"]
+CMD ["-m","anki.syncserver"]
