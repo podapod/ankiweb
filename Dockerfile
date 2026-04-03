@@ -12,6 +12,8 @@ RUN <<-EOT sh
 	apt-get clean && rm -rf /var/lib/apt/lists/* /var/lib/apt/lists/*
 
 	pip3 install --root-user-action ignore --break-system-packages anki
+
+	mkdir /data
 EOT
 
 ENV SYNC_BASE=/data
