@@ -5,7 +5,7 @@ services:
       context: .
     restart: unless-stopped
     environment:
-      - SYNC_USER1=user1:pass1
+      - SYNC_USER1=user@example.org:pass1
     volumes:
       - ./data:/data
     ports:

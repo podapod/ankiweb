@@ -20,7 +20,7 @@ To use *docker-ankiweb*, follow these steps:
 1. Clone and start the container:
 
        docker run -p 8080:8080 \
-         -e SYNC_USER1=user1:pass1 \
+         -e SYNC_USER1=user@example.org:pass1 \
          -v ./data:/data \
          docker.io/aguslr/ankiweb:latest
 
