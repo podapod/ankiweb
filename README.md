@@ -24,7 +24,10 @@ To use *docker-ankiweb*, follow these steps:
          -v ./data:/data \
          docker.io/aguslr/ankiweb:latest
 
-2. Access the WebUI with your browser by going to <http://127.0.0.1:8080>.
+2. On your Anki app, go to `Preferences > Syncing` and enter
+   <http://127.0.0.1:8080> as the self-hosted sync server.
+
+3. Log In with your credentials `user@example.org` and `pass1`.
 
 
 ### Variables
