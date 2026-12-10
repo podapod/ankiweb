@@ -1,5 +1,5 @@
-[aguslr/docker-ankiweb][1]
-==========================
+[podapod/ankiweb][1]
+====================
 
 [![docker-pulls](https://img.shields.io/docker/pulls/aguslr/ankiweb)](https://hub.docker.com/r/aguslr/ankiweb) [![image-size](https://img.shields.io/docker/image-size/aguslr/ankiweb/latest)](https://hub.docker.com/r/aguslr/ankiweb)
 
@@ -52,13 +52,13 @@ Instead of pulling the image from a remote repository, you can build it locally:
 
 1. Clone the repository:
 
-       git clone https://github.com/aguslr/docker-ankiweb.git
+       git clone https://github.com/podapod/ankiweb.git
 
 2. Change into the newly created directory and use `docker-compose` to build and
    launch the container:
 
-       cd docker-ankiweb && docker-compose up --build -d
+       cd ankiweb && docker-compose up --build -d
 
 
-[1]: https://github.com/aguslr/docker-ankiweb
+[1]: https://github.com/podapod/ankiweb
 [2]: https://docs.ankiweb.net/
